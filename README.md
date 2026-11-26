@@ -2,6 +2,8 @@
 
 Development version 0.1.0. An offline Python package and CLI for inspectable tabular classification experiments with four separate roles: training, probability calibration, threshold selection and final evaluation.
 
+[Read the model calibration project overview on LOFRANO Tecnologia (Portuguese)](https://lofranotecnologia.com.br/projetos/calibrated-tabular-lab/)
+
 Scikit-learn fits a fixed random forest, a logistic baseline and a prior baseline. A frozen forest is calibrated on held-out data. Original code audits deterministic splits, checks metrics and threshold costs independently, and writes bounded local reports. Calibration may worsen held-out scores; the report preserves both raw and calibrated values.
 
 ## Install and run
